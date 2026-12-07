@@ -1,0 +1,22 @@
+name: "Humble Choice December 2026"
+description: "Humble Choice December 2026 - 9 games including DOOM: The Dark Ages, Echo Point Nova, Neva, and more"
+url: "https://www.humblebundle.com/membership"
+games:
+  - name: "DOOM: The Dark Ages"
+    appid: 3017860
+  - name: "Echo Point Nova"
+    appid: 1836730
+  - name: "Neva"
+    appid: 2420660
+  - name: "Star Trucker"
+    appid: 2380050
+  - name: "Die in the Dungeon"
+    appid: 2026820
+  - name: "Enigma of Fear"
+    appid: 1507580
+  - name: "Cuisineer"
+    appid: 1963570
+  - name: "Turnip Boy Robs a Bank"
+    appid: 2097230
+  - name: "Dwarves: Glory, Death and Loot"
+    appid: 2205850

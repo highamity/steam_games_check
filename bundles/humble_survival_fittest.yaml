@@ -1,0 +1,28 @@
+name: "Humble 15th Anniversary - Survival of the Fittest"
+description: "Humble 15th Anniversary Survival Bundle - 12 items including Palworld, V Rising, Subnautica Below Zero, and more"
+url: "https://www.humblebundle.com/games/survival-fittest"
+games:
+  - name: "Palworld"
+    appid: 1623730
+  - name: "V Rising"
+    appid: 1604030
+  - name: "Subnautica: Below Zero"
+    appid: 848450
+  - name: "The Lord of the Rings: Return to Moria"
+    appid: 2933130
+  - name: "Cubic Odyssey"
+    appid: 3400000
+  - name: "Mr. Prepper"
+    appid: 761830
+  - name: "Survival: Fountain of Youth"
+    appid: 1967630
+  - name: "Trailmakers"
+    appid: 585420
+  - name: "Trailmakers: Airborne Expansion"
+    appid: 2285970
+  - name: "Trailmakers: Packing Heat"
+    appid: 3708690
+  - name: "Survival: Fountain of Youth - Sea Wolf Pack"
+    appid: 2866210
+  - name: "Survival: Fountain of Youth Supporter Pack"
+    appid: 2722240

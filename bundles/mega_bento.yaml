@@ -1,0 +1,48 @@
+name: "Fanatical Mega Bento Bundle"
+description: "Fanatical Mega Bento Bundle 게임 목록"
+url: "https://www.fanatical.com/en/bundle/mega-bento-bundle"
+games:
+  - name: "Gal*Gun: Double Peace"
+    appid: 511740
+  - name: "Gal*Gun Returns"
+    appid: 1425730
+  - name: "Gal*Gun 2"
+    appid: 851890
+  - name: "KinnikuNeko: SUPER MUSCLE CAT"
+    appid: 1332950
+  - name: "Hellsinker."
+    appid: 1067720
+  - name: "Relief"
+    appid: 3929330
+  - name: "Paper Animal Adventure"
+    appid: 1982120
+  - name: "MECHBLAZE"
+    appid: 1398500
+  - name: "Sense - A Cyberpunk Ghost Story"
+    appid: 1321050
+  - name: "GRAND CROSS: ReNOVATION"
+    appid: 1808900
+  - name: "Super Bullet Break"
+    appid: 1767170
+  - name: "Kitaria Fables"
+    appid: 1356280
+  - name: "Battle Chef Brigade Deluxe"
+    appid: 452570
+  - name: "White Day: A Labyrinth Named School"
+    appid: 466130
+  - name: "Athenian Rhapsody"
+    appid: 1671720
+  - name: "Hatarake! - Working Hard! Even though I getting isekai'd!"
+    appid: 1578030
+  - name: "Steel Vampire / 鋼鉄のヴァンパイア"
+    appid: 1277640
+  - name: "Transcendence Legacy - Voidswept"
+    appid: 2254680
+  - name: "Pocket Bravery"
+    appid: 1321100
+  - name: "Tenta Shooter / The 触シュー"
+    appid: 1392790
+  - name: "Kaichu - The Kaiju Dating Sim"
+    appid: 1922760
+  - name: "Undernauts: Labyrinth of Yomi"
+    appid: 1107460

@@ -521,13 +521,13 @@ def main(argv=None):
         if args.update_curator:
             print("🔄 큐레이터 캐시 강제 갱신 중...")
             curator_scanner.update_cache()
-        elif not curator_scanner.games:
-            # 캐시가 없으면 자동 스캔
-            curator_scanner.scan_all()
+        # 캐시가 있으면 로드만, 없으면 빈 상태로 진행 (--update-curator로만 갱신)
+        if curator_scanner.games:
+            print(f"✅ 큐레이터 캐시 로드: {len(curator_scanner.games)}개 게임")
+        else:
+            print("⚠️ 큐레이터 캐시가 비어있습니다. --update-curator 옵션으로 갱신하세요.")
         # 캐시에서 한글패치 있는 게임 appid 집합 추출
         curator_korean = {int(appid) for appid, has_kr in curator_scanner.games.items() if has_kr}
-        stats = curator_scanner.get_stats()
-        print(f"✅ 큐레이터 캐시 로드: {stats['total_cached']}개 게임 중 {stats['korean_patch_count']}개 한글패치")
 
     # Steam Store API 한국어/리뷰 정보 로드 (옵션)
     store_korean = set()

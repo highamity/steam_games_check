@@ -29,25 +29,32 @@ $env:STEAM_API_KEY = "YOUR_API_KEY"
 
 ### 3. Epic Games 연동 (선택 사항)
 
-Epic Games 라이브러리도 함께 비교하려면:
+Epic Games 라이브러리도 함께 비교하려면 **Legendary CLI**가 필요합니다.
 
-1. **Legendary CLI**가 프로젝트 폴더에 포함됨 (`legendary.exe`)
-2. 최초 1회 인증 필요:
-   ```powershell
-   python export_epic_games.py --auth-only
-   ```
-   - 브라우저가 열리면 Epic 계정 로그인
-   - `authorizationCode` 값을 복사하여 터미널에 붙여넣기
-3. 게임 목록 내보내기 (로컬 캐시에서, API 호출 없음):
-   ```powershell
-   python export_epic_games.py --output epic_games.json
-   ```
-   - `~/.config/legendary/metadata/` 캐시에서 600+개 게임을 즉시 읽어옴
-   - 최초 1회 캐시 동기화 필요 시: `--sync` 옵션 사용
-4. 번들 비교 시 `--epic-import` 옵션 사용:
-   ```powershell
-   python steam_bundle_check.py --vanity highlucky --bundle mega_bento --epic-import epic_games.json
-   ```
+#### Legendary CLI 설치
+```powershell
+# 방법 1: 공식 릴리스에서 직접 다운로드
+# https://github.com/legendary-gl/legendary/releases/latest
+# legendary_windows_x64.exe 다운로드 후 PATH에 추가 또는 프로젝트 폴더에 배치
+
+# 방법 2: pip로 설치 (Python 환경 필요)
+pip install legendary
+```
+
+#### 인증 및 게임 목록 내보내기
+```powershell
+# 1. 최초 1회 인증
+python export_epic_games.py --auth-only
+# 브라우저가 열리면 Epic 계정 로그인 후 authorizationCode 복사하여 붙여넣기
+
+# 2. 게임 목록 내보내기 (로컬 캐시에서, API 호출 없음)
+python export_epic_games.py --output epic_games.json
+# ~/.config/legendary/metadata/ 캐시에서 600+개 게임 즉시 읽어옴
+# 최초 1회 캐시 동기화 필요 시: --sync 옵션 사용
+
+# 3. 번들 비교 시 --epic-import 옵션 사용
+python steam_bundle_check.py --vanity highlucky --bundle mega_bento --epic-import epic_games.json
+```
 
 ### 4. 퀘이사 플레이 큐레이터 한글패치 연동 (선택 사항)
 
@@ -301,6 +308,7 @@ games:
 
 ## Epic 내보내기 동작 원리
 
+- **Legendary CLI 필요**: 별도 설치 필요 (https://github.com/legendary-gl/legendary/releases)
 - **로컬 캐시 사용**: `~/.config/legendary/metadata/` 폴더의 JSON 파일들을 읽어옴
 - **API 호출 없음**: `legendary list --json --force-refresh`로 한 번 동기화 후 즉시 읽기 가능
 - **게임만 필터**: `itemType: DURABLE`인 본편만 추출 (DLC, 에셋 제외)
@@ -340,7 +348,6 @@ steam_games_check/
 ├── export_epic_games.py       # Epic 라이브러리 내보내기 도우미
 ├── curator_korean.py          # 큐레이터 한글패치 스캐너/캐시
 ├── steam_store.py             # Steam 스토어 API 클라이언트 (신규)
-├── legendary.exe              # Legendary CLI (포함됨)
 ├── requirements.txt           # Python 의존성
 ├── .env.example              # 환경변수 템플릿
 ├── .env                      # 실제 API 키 (git에 커밋하지 마세요)

@@ -128,6 +128,9 @@ ENV/
 env.bak/
 venv.bak/
 
+# Legendary CLI (local only, GPL binary)
+legendary.exe
+
 # Spyder project settings
 .spyderproject
 .spyproject
